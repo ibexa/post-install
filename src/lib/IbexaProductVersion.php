@@ -14,7 +14,9 @@ use RuntimeException;
 class IbexaProductVersion
 {
     /** @const array<int, string> Order of this array is very important */
-    public const IBEXA_PRODUCTS = [
+    public const array IBEXA_PRODUCTS = [
+        'ibexa/cohesivo-commerce-sdk',
+        'ibexa/cohesivo',
         'ibexa/commerce',
         'ibexa/experience',
         'ibexa/headless',
